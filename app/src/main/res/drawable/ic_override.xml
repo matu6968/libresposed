@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Clockwise arc with arrowhead over a dot (Override MAC Randomization row). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Arc -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M4,15.5C4.8,11.2 8.2,8 12.2,8C15.4,8 18.1,9.9 19.4,12.6" />
+    <!-- Arrowhead -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M21.5,9.2L21,15.5L15.2,13.1Z" />
+    <!-- Dot -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M12,17.5m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+</vector>

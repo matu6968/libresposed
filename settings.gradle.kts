@@ -16,16 +16,11 @@ dependencyResolutionManagement {
         maven {
             url = uri("https://jitpack.io")
         }
-        mavenLocal {
-            content {
-                includeGroup("io.github.libxposed")
-            }
-        }
     }
     versionCatalogs {
         create("libs")
     }
 }
 
-rootProject.name = "MACsposed"
+rootProject.name = "Libresposed"
 include(":app")

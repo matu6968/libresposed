@@ -1,28 +1,28 @@
 plugins {
     alias(libs.plugins.agp.app)
-    alias(libs.plugins.kotlin)
+    alias(libs.plugins.kotlin.compose)
 }
 
 android {
-    namespace = "com.berdik.macsposed"
-    compileSdk = 34
-    buildToolsVersion = "34.0.0"
+    namespace = "io.github.matu6968.libresposed"
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
+    buildToolsVersion = "37.0.0"
 
     defaultConfig {
         minSdk = 31
-        targetSdk = 34
-        versionCode = 8
-        versionName = "1.1.5"
-        applicationId = "com.berdik.macsposed"
+        targetSdk = 37
+        versionCode = 10
+        versionName = "1.2.0"
+        applicationId = "io.github.matu6968.libresposed"
     }
 
     buildFeatures {
-        viewBinding = true
         compose = true
-    }
-
-    composeOptions {
-        kotlinCompilerExtensionVersion = "1.5.3"
+        buildConfig = true
     }
 
     buildTypes {
@@ -39,10 +39,6 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
 
-    kotlin {
-        jvmToolchain(17)
-    }
-
     packaging {
         resources {
             merges += "META-INF/xposed/*"
@@ -57,9 +53,14 @@ android {
 }
 
 dependencies {
+    implementation(platform(libs.compose.bom))
+    implementation(libs.compose.ui)
+    implementation(libs.compose.material3)
+    implementation(libs.compose.material.icons)
+    implementation(libs.compose.ui.tooling.preview)
+    debugImplementation(libs.compose.ui.tooling)
+    implementation(libs.activity.compose)
     implementation(libs.appcompat)
-    implementation(libs.constraintlayout)
-    implementation(libs.markdownview)
     implementation(libs.libxposed.service)
     compileOnly(libs.libxposed.api)
     implementation(libs.libsu.core)

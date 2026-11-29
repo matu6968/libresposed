@@ -1,6 +1,67 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">MACsposed</string>
-    <string name="xposed_description">Add support for MAC Address spoofing to Android 12 through 14!</string>
+    <string name="app_name" translatable="false">Libresposed</string>
+    <string name="xposed_description">Block MAC address randomization and set a MAC address on Android 12 and newer.</string>
     <string name="tile_label">Override MAC Randomization</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_settings">Settings</string>
+    <string name="settings_title">Settings</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="status_root_title">Root Access Unavailable</string>
+    <string name="status_root_body">Please enable root access for Libresposed in the Magisk or KernelSU app. After enabling root access, you may need to force stop Libresposed.</string>
+    <string name="status_inactive_title">Module Not Activated</string>
+    <string name="status_inactive_body">Please enable Libresposed in the LSPosed manager and reboot your device.</string>
+    <string name="status_scope_title">Scope Incomplete</string>
+    <string name="status_scope_body">Libresposed needs System Framework, System UI and Settings in its LSPosed scope. Approve the scope request from LSPosed, then reboot your device.</string>
+    <string name="settings_custom_mac_title">Custom MAC address</string>
+    <string name="debug_hook_stale" translatable="false">Debug build: Libresposed was updated since boot, so the hook hasn\'t reloaded and won\'t see setting changes. Reboot before testing MAC changes.</string>
+    <string name="status_reboot_title">Reboot Required</string>
+    <string name="status_reboot_body">Please reboot your device to complete the installation of Libresposed.</string>
+    <string name="status_active_title">Module Activated</string>
+    <string name="status_active_blocking">Libresposed is blocking Android from automatically changing your device\'s MAC address.</string>
+    <string name="status_active_allowing">Libresposed is allowing Android to automatically change your device\'s MAC address.</string>
+
+    <string name="override_mac">Override MAC Randomization</string>
+    <string name="current_mac">Current MAC Address</string>
+    <string name="current_mac_unknown">Unavailable</string>
+    <string name="new_mac">New MAC Address</string>
+    <string name="generate_mac">Generate Random MAC Address</string>
+    <string name="set_mac">Set MAC Address</string>
+
+    <string name="mac_malformed">Your input is too short to be a MAC address. Please ensure that your input uses the following format and try again:\n\nXX:XX:XX:XX:XX:XX</string>
+    <string name="mac_all_zeros">A MAC address made up only of zeros cannot be used. Please enter a different MAC address.</string>
+    <string name="mac_multicast">MAC addresses that have an odd number as their first octet cannot be used for spoofing. Please change your first octet to an even number and try again.</string>
+    <string name="mac_set_success">MAC address changed to %1$s.</string>
+    <string name="mac_apply_failed">Libresposed could not apply the MAC address. Check that root access is granted and try again.</string>
+    <string name="mac_permanent_unavailable">Libresposed could not read this device\'s permanent MAC address.</string>
+    <string name="mac_module_unavailable">Libresposed could not reach the module. Reboot and try again.</string>
+    <string name="mac_reverted">Wi-Fi could not connect using this MAC address, so Libresposed restored the previous one. Your device\'s Wi-Fi driver may not support changing the MAC address.</string>
+    <string name="mac_restore_failed">The override was turned off, but Libresposed could not restore your device\'s permanent MAC address. Reboot to restore it.</string>
+    <string name="mac_boot_fallback">Wi-Fi could not connect using the spoofed MAC address %1$s after the last boot, so Libresposed switched back to your device\'s permanent MAC address. The override is still on. Set a different MAC address to try again.</string>
+
+    <string name="setting_language">Language</string>
+    <string name="setting_dark_mode">Dark Mode</string>
+    <string name="setting_follow_system">Follow System</string>
+    <string name="setting_dark_on">Always On</string>
+    <string name="setting_dark_off">Always Off</string>
+    <string name="setting_hook_behavior">Hook Activation Behavior</string>
+    <string name="setting_behavior_none">Do Not Change MAC Address</string>
+    <string name="setting_behavior_real">Set Device\'s Real MAC Address</string>
+    <string name="setting_behavior_random">Set Random MAC Address</string>
+    <string name="setting_restore">Restore MAC Address on Boot</string>
+    <string name="setting_restore_summary">Restores the spoofed MAC address when the device is booted and the override is enabled.</string>
+    <string name="setting_log">Log Attempts by Android to Change MAC Address</string>
+    <string name="setting_log_summary">When enabled, any attempt by the operating system to change the MAC address is logged in the LSPosed Manager.</string>
+    <string name="setting_add_tile">Add Tile to Tile Drawer</string>
+    <string name="setting_add_tile_summary">Adds the Libresposed Quick Settings Tile to the tile drawer.</string>
+    <string name="tile_added">The quick settings tile has been added to the tile drawer.</string>
+    <string name="setting_uninstall">Uninstall</string>
+    <string name="setting_uninstall_summary">Uninstalls Libresposed and deletes all files associated with it.</string>
+    <string name="uninstall_title">Uninstall Libresposed</string>
+    <string name="uninstall_body">You are about to uninstall Libresposed. Are you sure you want to do this?</string>
+    <string name="keypad_backspace">Backspace</string>
+    <string name="keypad_close">Close keypad</string>
 </resources>

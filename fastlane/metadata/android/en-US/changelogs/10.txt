@@ -1,0 +1,19 @@
+After a long pause in development, hello to the first official Libresposed release! 🥳
+
+Libresposed 1.2.0 adds support for versions through Android 15 up to Android 17, and migrates to LSPosed API 101. An LSPosed build with API 101 support such as Vector is required; this version is not compatible with API 100-only frameworks. If you are unable to use an LSPosed version that supports API 101, then you must stay on Libresposed v1.1.5.
+
+Other changes introduced with this release include:
+
+* Integrated support for MAC address spoofing which eliminates the need to rely on third party spoofing applications. Although third party spoofing tools are no longer required, they are still supported if you wish to continue using them.
+* A built-in user interface with support for Material You theming and dark mode.
+* A redesigned app icon for consistency with the new UI's design language.
+* Support for restoring a spoofed MAC address on boot.
+* Support for disabling logging of attempts by Android to change the MAC address in the LSPosed Manager.
+* Long-pressing the Quick Settings tile will now open Libresposed instead of showing the app info screen.
+* Add workarounds for MediaTek MT6877/MT6893 chipsets to prevent failures to apply MAC address changes.
+* Libresposed will now automatically detect the interface name used by the device for WiFi access. Previously, Libresposed only supported devices that use wlan0 as the name for the network interface.
+* Changed app name from com.berdik.macsposed to io.github.matu6968.libresposed to be able to publish the app, a app uninstall and reinstall is needed to use this version from now on.
+
+Unlike MACsposed where it shifted to a paid licensing model and requires an in-app purchase of a subscription or a lifetime license to unlock it's functionality, Libresposed will stay forever free software as in freedom.
+
+
