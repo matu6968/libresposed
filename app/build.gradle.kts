@@ -20,6 +20,12 @@ android {
         applicationId = "io.github.matu6968.libresposed"
     }
 
+    androidResources {
+        // Only ship library translations for languages the app itself is translated into.
+        // Keep in sync with res/xml/locales_config.xml.
+        localeFilters += listOf("en", "ar", "hi", "pl")
+    }
+
     buildFeatures {
         compose = true
         buildConfig = true
@@ -27,9 +33,9 @@ android {
 
     buildTypes {
         release {
-            isMinifyEnabled = false
-            isShrinkResources = false
-            proguardFiles("proguard-rules.pro")
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
             signingConfig = signingConfigs["debug"]
         }
     }

@@ -13,6 +13,7 @@ Other changes introduced with this release include:
 * Add workarounds for MediaTek MT6877/MT6893 chipsets to prevent failures to apply MAC address changes.
 * Libresposed will now automatically detect the interface name used by the device for WiFi access. Previously, Libresposed only supported devices that use wlan0 as the name for the network interface.
 * Changed app name from com.berdik.macsposed to io.github.matu6968.libresposed to be able to publish the app, a app uninstall and reinstall is needed to use this version from now on.
+* Add Polish, Arabic and Hindi translations.
 
 Unlike MACsposed where it shifted to a paid licensing model and requires an in-app purchase of a subscription or a lifetime license to unlock it's functionality, Libresposed will stay forever free software as in freedom.
 

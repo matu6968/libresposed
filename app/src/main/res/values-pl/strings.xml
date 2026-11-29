@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Libresposed</string>
+    <string name="xposed_description">Blokuje losowanie adresu MAC i pozwala ustawić własny adres MAC na Androidzie 12 i nowszym.</string>
+    <string name="tile_label">Zastąp losowanie MAC</string>
+
+    <string name="nav_home">Strona główna</string>
+    <string name="nav_settings">Ustawienia</string>
+    <string name="settings_title">Ustawienia</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Anuluj</string>
+
+    <string name="status_root_title">Brak dostępu root</string>
+    <string name="status_root_body">Włącz dostęp root dla Libresposed w aplikacji Magisk lub KernelSU. Po włączeniu dostępu root może być konieczne wymuszenie zatrzymania Libresposed.</string>
+    <string name="status_inactive_title">Moduł nieaktywny</string>
+    <string name="status_inactive_body">Włącz Libresposed w menedżerze LSPosed i uruchom ponownie urządzenie.</string>
+    <string name="status_scope_title">Niepełny zakres</string>
+    <string name="status_scope_body">Libresposed wymaga, aby w jego zakresie LSPosed znalazły się: System Framework, System UI i Ustawienia. Zatwierdź prośbę o zakres w LSPosed, a następnie uruchom ponownie urządzenie.</string>
+    <string name="settings_custom_mac_title">Niestandardowy adres MAC</string>
+    <string name="status_reboot_title">Wymagane ponowne uruchomienie</string>
+    <string name="status_reboot_body">Uruchom ponownie urządzenie, aby dokończyć instalację Libresposed.</string>
+    <string name="status_active_title">Moduł aktywny</string>
+    <string name="status_active_blocking">Libresposed blokuje Androidowi automatyczną zmianę adresu MAC Twojego urządzenia.</string>
+    <string name="status_active_allowing">Libresposed pozwala Androidowi automatycznie zmieniać adres MAC Twojego urządzenia.</string>
+
+    <string name="override_mac">Zastąp losowanie adresu MAC</string>
+    <string name="current_mac">Obecny adres MAC</string>
+    <string name="current_mac_unknown">Niedostępny</string>
+    <string name="new_mac">Nowy adres MAC</string>
+    <string name="generate_mac">Wygeneruj losowy adres MAC</string>
+    <string name="set_mac">Ustaw adres MAC</string>
+
+    <string name="mac_malformed">Wpisany tekst jest za krótki, aby mógł być adresem MAC. Upewnij się, że ma następujący format, i spróbuj ponownie:\n\nXX:XX:XX:XX:XX:XX</string>
+    <string name="mac_all_zeros">Nie można użyć adresu MAC składającego się z samych zer. Wpisz inny adres MAC.</string>
+    <string name="mac_multicast">Adresów MAC, których pierwszy oktet jest liczbą nieparzystą, nie można użyć do podmiany. Zmień pierwszy oktet na liczbę parzystą i spróbuj ponownie.</string>
+    <string name="mac_set_success">Adres MAC zmieniono na %1$s.</string>
+    <string name="mac_apply_failed">Libresposed nie mógł zastosować adresu MAC. Sprawdź, czy przyznano dostęp root, i spróbuj ponownie.</string>
+    <string name="mac_permanent_unavailable">Libresposed nie mógł odczytać stałego adresu MAC tego urządzenia.</string>
+    <string name="mac_module_unavailable">Libresposed nie mógł połączyć się z modułem. Uruchom ponownie urządzenie i spróbuj jeszcze raz.</string>
+    <string name="mac_reverted">Nie udało się połączyć z Wi-Fi przy użyciu tego adresu MAC, więc Libresposed przywrócił poprzedni. Sterownik Wi-Fi Twojego urządzenia może nie obsługiwać zmiany adresu MAC.</string>
+    <string name="mac_restore_failed">Zastępowanie zostało wyłączone, ale Libresposed nie mógł przywrócić stałego adresu MAC Twojego urządzenia. Uruchom ponownie urządzenie, aby go przywrócić.</string>
+    <string name="mac_boot_fallback">Po ostatnim uruchomieniu nie udało się połączyć z Wi-Fi przy użyciu podmienionego adresu MAC %1$s, więc Libresposed przywrócił stały adres MAC Twojego urządzenia. Zastępowanie jest nadal włączone. Ustaw inny adres MAC, aby spróbować ponownie.</string>
+
+    <string name="setting_language">Język</string>
+    <string name="setting_dark_mode">Tryb ciemny</string>
+    <string name="setting_follow_system">Zgodnie z systemem</string>
+    <string name="setting_dark_on">Zawsze włączony</string>
+    <string name="setting_dark_off">Zawsze wyłączony</string>
+    <string name="setting_hook_behavior">Zachowanie po aktywacji hooka</string>
+    <string name="setting_behavior_none">Nie zmieniaj adresu MAC</string>
+    <string name="setting_behavior_real">Ustaw prawdziwy adres MAC urządzenia</string>
+    <string name="setting_behavior_random">Ustaw losowy adres MAC</string>
+    <string name="setting_restore">Przywracaj adres MAC przy uruchomieniu</string>
+    <string name="setting_restore_summary">Przywraca podmieniony adres MAC po uruchomieniu urządzenia, jeśli zastępowanie jest włączone.</string>
+    <string name="setting_log">Rejestruj próby zmiany adresu MAC przez Androida</string>
+    <string name="setting_log_summary">Po włączeniu każda próba zmiany adresu MAC przez system operacyjny jest zapisywana w dzienniku menedżera LSPosed.</string>
+    <string name="setting_add_tile">Dodaj kafelek do listy kafelków</string>
+    <string name="setting_add_tile_summary">Dodaje kafelek Szybkich ustawień Libresposed do listy dostępnych kafelków.</string>
+    <string name="tile_added">Kafelek Szybkich ustawień został dodany do listy kafelków.</string>
+    <string name="setting_uninstall">Odinstaluj</string>
+    <string name="setting_uninstall_summary">Odinstalowuje Libresposed i usuwa wszystkie powiązane z nim pliki.</string>
+    <string name="uninstall_title">Odinstaluj Libresposed</string>
+    <string name="uninstall_body">Zamierzasz odinstalować Libresposed. Czy na pewno chcesz to zrobić?</string>
+    <string name="keypad_backspace">Usuń znak</string>
+    <string name="keypad_close">Zamknij klawiaturę</string>
+</resources>
