@@ -77,3 +77,21 @@ or run the full build, including lint, with:
 ```bash
 ./gradlew build
 ```
+
+## Troubleshooting 
+
+### Unable to access root after install? 
+
+Get the uid of Libresposed, with:
+
+```bash
+pm list packages -U | grep libresposed
+```
+
+then, if using Magisk, modify the policy list with:
+
+```bash
+magisk --sqlite "REPLACE INTO policies (uid,policy,until,logging,notification) VALUES(<UID>,2,0,1,1);"
+```
+
+and force-stop Libresposed. 
